@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="¿Querés salir conmigo?" />
+  <title>¿Salimos el viernes? 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <main class="card" id="app">
+    <!-- Paso 1: La pregunta -->
+    <section class="step step-active" data-step="1">
+      <p class="eyebrow">Tengo algo importante que preguntarte...</p>
+      <h1>¿Querés salir conmigo el próximo <span class="highlight">viernes 29 de mayo</span>?</h1>
+      <p class="subtitle">Prometo que va a ser divertido. Bueno, al menos para mí. 😏</p>
+
+      <div class="buttons-area" id="buttons-area">
+        <button type="button" class="btn btn-yes" id="btn-yes">¡Sí, obvio! 💖</button>
+        <button type="button" class="btn btn-no" id="btn-no">No</button>
+      </div>
+      <p class="hint-no" id="hint-no" hidden>El botón "No" está de mal humor hoy...</p>
+    </section>
+
+    <!-- Paso 2: Elegir plan -->
+    <section class="step" data-step="2">
+      <p class="eyebrow">¡Genial! Ahora lo difícil:</p>
+      <h2>¿Qué plan te tienta más?</h2>
+      <p class="subtitle">Elegí una opción (no hay respuesta incorrecta, excepto no elegir ninguna).</p>
+
+      <form class="options" id="options-form">
+        <label class="option-card">
+          <input type="radio" name="plan" value="escape" required />
+          <span class="option-emoji">🔐🍽️</span>
+          <span class="option-title">Sala de escape + cena</span>
+          <span class="option-desc">Resolver misterios juntos y después comer algo rico.</span>
+        </label>
+
+        <label class="option-card">
+          <input type="radio" name="plan" value="bar" />
+          <span class="option-emoji">🍺✨</span>
+          <span class="option-title">Algún barcito</span>
+          <span class="option-desc">Tranquis, charla y algo para tomar en un lugar con onda.</span>
+        </label>
+
+        <label class="option-card">
+          <input type="radio" name="plan" value="casa" />
+          <span class="option-emoji">🏠🎲</span>
+          <span class="option-title">Cena en casa + juego</span>
+          <span class="option-desc">Cocino (o intento), juego de mesa y cero filas.</span>
+        </label>
+
+        <label class="option-card">
+          <input type="radio" name="plan" value="bowling" />
+          <span class="option-emoji">🎳🍟</span>
+          <span class="option-title">Bowling / pool + picadita</span>
+          <span class="option-desc">Competencia amistosa, snacks y probablemente yo perdiendo.</span>
+        </label>
+      </form>
+
+      <button type="button" class="btn btn-primary" id="btn-continue" disabled>Continuar →</button>
+    </section>
+
+    <!-- Paso 3: Confirmación -->
+    <section class="step" data-step="3">
+      <p class="eyebrow">¡Listo, cita confirmada!</p>
+      <h2 id="confirm-title">Tu plan elegido</h2>
+      <div class="confirm-box" id="confirm-detail"></div>
+
+      <div class="pickup">
+        <span class="pickup-icon">🚗</span>
+        <p>
+          Te paso a buscar el <strong>viernes 29 de mayo a las 20:00 hs</strong>
+          por tu hogar. ¡No te olvides de estar lista/o! 😉
+        </p>
+      </div>
+
+      <p class="sent-note" id="sent-note" hidden>Ya le avisé a quien organiza todo esto. 🤫</p>
+      <p class="love-footer">Te quiero. Nos vemos el viernes. 💕</p>
+    </section>
+  </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="js/app.js"></script>
+</body>
+</html>
